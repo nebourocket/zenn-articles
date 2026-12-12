@@ -138,3 +138,4 @@ client.reflect(bank_id="my-bank", query="Tell me about Alice")
 - ベンチマーク: https://benchmarks.hindsight.ai/
 
 ※スター数は執筆時点（2026年12月12日）のものです。機能の説明はREADMEの記載をもとにしています。クライアントのインストールとAPI確認は実際に私の環境で行いましたが、サーバーを立てた動作確認は未実施です。
+
