@@ -1,0 +1,16 @@
+title: "小さく作って、買い切りで売る。サーバーなし・無料インフラだけの個人Webアプリ実践ノート"
+summary: "サーバーもアカウントも作らず、GitHub PagesとlocalStorageだけで小さなWebアプリを作り、Stripeの決済リンクと署名つきライセンスキーで買い切り販売するまでの実践ノート。企画・無料/Pro境界設計・実装・SEO・決済・公開・実例4本の解剖・運用までを、表とチェックリスト中心にまとめました。"
+topics: ["個人開発", "Webアプリ", "GitHubPages", "Stripe", "収益化"]
+published: true
+price: 1000
+chapters:
+  - 01-intro
+  - 02-theme
+  - 03-free-pro
+  - 04-architecture
+  - 05-implementation
+  - 06-seo
+  - 07-payment-license
+  - 08-publish
+  - 09-case-studies
+  - 10-operation
