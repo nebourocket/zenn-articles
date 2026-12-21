@@ -20,7 +20,7 @@ free: true
 | サブスク棚卸し | 登録しているサブスクを整理し、年間の負担を見える化する | 無料は5件まで、Proは買い切り500円 |
 | バイト給料計算ツール | シフトから給料の合計や月収の見込みを計算する | 無料は31シフトまで、Proは買い切り500円 |
 
-筋トレ種目サーチは https://nebourocket.github.io/exercise-search/ 、サブスク棚卸しは https://nebourocket.github.io/subscription-audit/ 、バイト給料計算ツールは https://nebourocket.github.io/shift-salary/ で公開しています。
+筋トレ種目サーチは https://nebourocket.is-a.dev/exercise-search/ 、サブスク棚卸しは https://nebourocket.is-a.dev/subscription-audit/ 、バイト給料計算ツールは https://nebourocket.is-a.dev/shift-salary/ で公開しています。
 
 共通しているのは、利用者のデータをサーバーに送らないことです。入力した内容は、利用者自身のブラウザの中（localStorage）にだけ残ります。アカウント登録もありません。私の側で預かる情報がなければ、守るべきものも、運用で悩むことも、ずっと少なくなります。
 

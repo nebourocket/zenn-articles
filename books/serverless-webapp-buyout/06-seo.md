@@ -17,7 +17,7 @@ free: false
 | シフト給与シミュレーター | バイト 給料 計算、深夜割増 計算 |
 | エクササイズデータベース | 筋トレ 種目 検索、部位別 種目 |
 
-私のアプリで言えば、[サブスク棚卸し](https://nebourocket.github.io/subscription-audit/)、[バイト給料計算ツール](https://nebourocket.github.io/shift-salary/)、[筋トレ種目サーチ](https://nebourocket.github.io/exercise-search/)は、いずれも「やりたいこと」が名前から分かるようにしています。名前と説明が検索する人の言葉に近いほど、ページの内容と検索意図がそろいます。
+私のアプリで言えば、[サブスク棚卸し](https://nebourocket.is-a.dev/subscription-audit/)、[バイト給料計算ツール](https://nebourocket.is-a.dev/shift-salary/)、[筋トレ種目サーチ](https://nebourocket.is-a.dev/exercise-search/)は、いずれも「やりたいこと」が名前から分かるようにしています。名前と説明が検索する人の言葉に近いほど、ページの内容と検索意図がそろいます。
 
 狙う言葉は、一つのページに一つか二つで十分です。あれもこれも詰め込むと、何のページかぼやけてしまいます。
 
