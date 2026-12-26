@@ -1,0 +1,16 @@
+title: "OpenBot入門。自分のインフラで動くAI同僚ワークスペースを、承認と監査つきで使いこなす"
+summary: "CopilotKitのOpenBotは、AI同僚（Bot）に専用のコンピュータ・ブラウザ・ツールを持たせ、すべての操作を承認と監査のゲートウェイに通すセルフホスト可能なワークスペースです。デスクトップ／ソース／Kubernetesの3経路のセットアップ、Botの作り方と育て方、コンピュータとガバナンス、AG-UIとMCPでの接続、チーム導入と運用・コスト・限界までを、公式ドキュメントの精読に基づいて表とチェックリスト中心にまとめました。"
+topics: ["OpenBot", "CopilotKit", "AIエージェント", "AGUI", "MCP"]
+published: true
+price: 1000
+chapters:
+  - 01-intro
+  - 02-why
+  - 03-setup
+  - 04-bots
+  - 05-computer
+  - 06-governance
+  - 07-agui-mcp
+  - 08-deploy
+  - 09-operation
+  - 10-conclusion
